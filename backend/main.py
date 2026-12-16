@@ -9,6 +9,8 @@ import time
 from typing import Any, Optional
 
 os.environ.setdefault("HF_HOME", str(Path(tempfile.gettempdir()) / "hf_home"))
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
+os.environ.setdefault("HF_HUB_ENABLE_HF_TRANSFER", "0")
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
