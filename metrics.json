@@ -1,0 +1,25 @@
+{
+  "dataset": "IMDB Sentiment Classification",
+  "num_labels": 2,
+  "label_mapping": {
+    "0": "Negative",
+    "1": "Positive"
+  },
+  "models": {
+    "pretrained_bert": {
+      "display_name": "Pretrained + Fine-Tuned BERT",
+      "architecture": "bert-base-uncased",
+      "test_accuracy": 0.92028,
+      "test_f1": 0.921309,
+      "training_time_seconds": 1162.53
+    },
+    "scratch_bert": {
+      "display_name": "BERT from Scratch",
+      "architecture": "BertConfig (from scratch)",
+      "parameters": 109483778,
+      "test_accuracy": 0.8486,
+      "test_f1": 0.847213,
+      "training_time_seconds": 1166.15
+    }
+  }
+}

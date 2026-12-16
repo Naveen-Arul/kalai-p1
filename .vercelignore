@@ -1,0 +1,9 @@
+.venv/
+.git/
+frontend/node_modules/
+__pycache__/
+*.pyc
+*.safetensors
+pretrained_bert/
+scratch_bert/
+start_app.ps1

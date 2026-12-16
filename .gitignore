@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model weights (hosted on Hugging Face Hub via HF_MODEL_REPO)
+*.safetensors
+
+# Node / Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# Vercel
+.vercel/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
